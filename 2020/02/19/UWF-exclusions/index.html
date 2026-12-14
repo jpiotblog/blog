@@ -147,7 +147,7 @@
   </div>
 </aside>
 <script type="application/json" id="security-feed">{
-  "generated": "2026-12-14T07:25:38.344Z",
+  "generated": "2026-12-14T07:34:30.149Z",
   "indexUrl": "https://jpaiblog.github.io/blog/security/",
   "items": [
     {
@@ -203,12 +203,12 @@
 	
 	<section class="article typo">
   	<div class="article-entry" itemprop="articleBody">
-    	<p>UWF の除外設定を実施するにあたり、留意いただきたい内容をお纏めいたします。</p>
+      <p>UWF の除外設定を実施するにあたり、留意いただきたい内容をお纏めいたします。</p>
 <span id="more"></span>
 <br>
 
 <hr>
-<h2 id="除外設定に関するお問い合わせについて"><a href="#除外設定に関するお問い合わせについて" class="headerlink" title="除外設定に関するお問い合わせについて"></a>除外設定に関するお問い合わせについて</h2><p>UWF は、保護対象領域に対する書き込みをオーバーレイ領域でキャッシュし、OS 再起動をトリガーにキャッシュした情報をリセットして、UWF を有効化した時点に戻します。ある製品を動作させようとしたときに、OS 再起動後に情報がリセットされると不都合が発生する場合、除外設定を追加することで期待通りに動作させることができる可能性があります。<br>この時、各製品で必要な除外設定につきましては、各製品サポートよりご案内させていただいております。下記例を参照ください。  </p>
+<h2 id="除外設定に関するお問い合わせについて" data-numbered-heading><a href="#除外設定に関するお問い合わせについて" class="headerlink" title="除外設定に関するお問い合わせについて"></a><span class="heading-number">1.</span> 除外設定に関するお問い合わせについて</h2><p>UWF は、保護対象領域に対する書き込みをオーバーレイ領域でキャッシュし、OS 再起動をトリガーにキャッシュした情報をリセットして、UWF を有効化した時点に戻します。ある製品を動作させようとしたときに、OS 再起動後に情報がリセットされると不都合が発生する場合、除外設定を追加することで期待通りに動作させることができる可能性があります。<br>この時、各製品で必要な除外設定につきましては、各製品サポートよりご案内させていただいております。下記例を参照ください。  </p>
 <ul>
 <li><p>質問例 1. Microsoft Defender に必要な除外設定を教えてほしい<br> -&gt; Microsoft Defender の製品サポートへお問い合わせください</p>
 </li>
@@ -219,7 +219,7 @@
 </ul>
 <p>除外設定の追加によって何らかの問題が発生した場合、除外対象パスを使用するプロセス側にて調査が必要となる場合がございます。対象の製品サポートへ事例の有無や対処方法についてお問い合わせください。  </p>
 <hr>
-<h2 id="除外を推奨しないパスについて"><a href="#除外を推奨しないパスについて" class="headerlink" title="除外を推奨しないパスについて"></a>除外を推奨しないパスについて</h2><p>システムの起動の初期段階でアクセスするフォルダ (C:\Windows 配下など) は、他のデータと一貫性を持っているため、一部のフォルダーのみを除外することで問題が発生する場合があります。この一貫性が崩れた場合、システムがハンドルできない問題が発生し 「SYSTEM THREAD EXCEPTION NOT HANDLED」 エラー表示されます。これは、システム内部にて Access violation が発生 (アクセスできる情報としてアクセスしたが、情報が無いか権限が無く失敗) することでシステムの起動が進められなくなるためです。  </p>
+<h2 id="除外を推奨しないパスについて" data-numbered-heading><a href="#除外を推奨しないパスについて" class="headerlink" title="除外を推奨しないパスについて"></a><span class="heading-number">2.</span> 除外を推奨しないパスについて</h2><p>システムの起動の初期段階でアクセスするフォルダ (C:\Windows 配下など) は、他のデータと一貫性を持っているため、一部のフォルダーのみを除外することで問題が発生する場合があります。この一貫性が崩れた場合、システムがハンドルできない問題が発生し 「SYSTEM THREAD EXCEPTION NOT HANDLED」 エラー表示されます。これは、システム内部にて Access violation が発生 (アクセスできる情報としてアクセスしたが、情報が無いか権限が無く失敗) することでシステムの起動が進められなくなるためです。  </p>
 <p>なお、レジストリの除外については下記公開情報のとおり、HKLM レジストリ ハイブの幾つかのキー配下のサブキーでのみ実行いただけます。こちらに該当しないレジストリを除外設定しようとすると、アクセス拒否のエラーと共に実行が失敗します。仮に設定時にエラーが出なかった場合でも、HKCU や HKU 配下など、除外が許可されていない (マイクロソフト側で正常動作を保証しない) パスにつきましては、書き込み結果の不整合による予期しない動作の原因になります。    </p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/windows-hardware/customize/enterprise/uwf-registryfilteraddexclusion">UWF_RegistryFilter.AddExclusion</a>  <blockquote>
@@ -288,7 +288,7 @@
 </li>
 </ul>
 <hr>
-<h2 id="Microsoft-Defender-用の除外設定について"><a href="#Microsoft-Defender-用の除外設定について" class="headerlink" title="Microsoft Defender 用の除外設定について"></a>Microsoft Defender 用の除外設定について</h2><p>弊社より提供させていただいておりますマルウェア対策ソフトウェア (Microsoft Defender および System Center Endpoint Protection) につきましては、除外設定を下記サイトにて公開しております。  </p>
+<h2 id="Microsoft-Defender-用の除外設定について" data-numbered-heading><a href="#Microsoft-Defender-用の除外設定について" class="headerlink" title="Microsoft Defender 用の除外設定について"></a><span class="heading-number">3.</span> Microsoft Defender 用の除外設定について</h2><p>弊社より提供させていただいておりますマルウェア対策ソフトウェア (Microsoft Defender および System Center Endpoint Protection) につきましては、除外設定を下記サイトにて公開しております。  </p>
 <p><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/windows-hardware/customize/enterprise/uwf-antimalware-support">UWF で保護されているデバイスでマルウェア対策のサポート</a>  </p>
 <p>また、これらの除外設定に伴い発生する問題の事例をご紹介します。比較的新しいバージョンの OS (Windows 10 バージョン 1909 以降) におきましては、2020&#x2F;6&#x2F;17 現在にて発生報告は確認されておりません。関連すると思われる問題が確認された場合には、Microsoft Defender 製品サポートへお問い合わせください。  </p>
 <ul>
@@ -311,7 +311,7 @@
 </li>
 </ul>
 <hr>
-<h2 id="Windows-Update-用の除外設定について"><a href="#Windows-Update-用の除外設定について" class="headerlink" title="Windows Update 用の除外設定について"></a>Windows Update 用の除外設定について</h2><p>Windows Update の適用を除外設定で対応する場合、更新対象になりうるコンポーネントを全て除外する必要があるため、現実的に不可能です。下記サイトの情報を参考に、<a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/windows-hardware/customize/enterprise/service-uwf-protected-devices">UWF サービス モード</a>のご利用をご検討ください。</p>
+<h2 id="Windows-Update-用の除外設定について" data-numbered-heading><a href="#Windows-Update-用の除外設定について" class="headerlink" title="Windows Update 用の除外設定について"></a><span class="heading-number">4.</span> Windows Update 用の除外設定について</h2><p>Windows Update の適用を除外設定で対応する場合、更新対象になりうるコンポーネントを全て除外する必要があるため、現実的に不可能です。下記サイトの情報を参考に、<a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/windows-hardware/customize/enterprise/service-uwf-protected-devices">UWF サービス モード</a>のご利用をご検討ください。</p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/windows-hardware/customize/enterprise/uwf-apply-windows-updates">UWF で保護されているデバイスに Windows 更新プログラムを適用します。</a></li>
 </ul>

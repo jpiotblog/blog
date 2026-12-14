@@ -144,7 +144,7 @@
   </div>
 </aside>
 <script type="application/json" id="security-feed">{
-  "generated": "2026-12-14T07:25:38.344Z",
+  "generated": "2026-12-14T07:34:30.149Z",
   "indexUrl": "https://jpaiblog.github.io/blog/security/",
   "items": [
     {
@@ -200,12 +200,12 @@
 	
 	<section class="article typo">
   	<div class="article-entry" itemprop="articleBody">
-    	<p>UWF 機能に関してよくあるご質問とその回答をまとめております。</p>
+      <p>UWF 機能に関してよくあるご質問とその回答をまとめております。</p>
 <span id="more"></span>
 <br>
 
 <hr>
-<h4 id="製品を理解するために参考となる公開情報を教えて欲しい"><a href="#製品を理解するために参考となる公開情報を教えて欲しい" class="headerlink" title="製品を理解するために参考となる公開情報を教えて欲しい"></a>製品を理解するために参考となる公開情報を教えて欲しい</h4><details><summary style="font-size: 10pt">回答</summary>
+<h4 id="製品を理解するために参考となる公開情報を教えて欲しい" data-numbered-heading><a href="#製品を理解するために参考となる公開情報を教えて欲しい" class="headerlink" title="製品を理解するために参考となる公開情報を教えて欲しい"></a><span class="heading-number">1.</span> 製品を理解するために参考となる公開情報を教えて欲しい</h4><details><summary style="font-size: 10pt">回答</summary>
 
 <ul>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/windows-hardware/customize/enterprise/unified-write-filter">統合書き込みフィルター (UWF) 機能</a>  <blockquote>
@@ -234,25 +234,25 @@
 </details></li>
 </ul>
 <hr>
-<h4 id="Windows-Update-時に-CPU-が高くならないようにしたい"><a href="#Windows-Update-時に-CPU-が高くならないようにしたい" class="headerlink" title="Windows Update 時に CPU が高くならないようにしたい"></a>Windows Update 時に CPU が高くならないようにしたい</h4><details><summary style="font-size: 10pt">回答</summary>
+<h4 id="Windows-Update-時に-CPU-が高くならないようにしたい" data-numbered-heading><a href="#Windows-Update-時に-CPU-が高くならないようにしたい" class="headerlink" title="Windows Update 時に CPU が高くならないようにしたい"></a><span class="heading-number">2.</span> Windows Update 時に CPU が高くならないようにしたい</h4><details><summary style="font-size: 10pt">回答</summary>
 
 <p>WmiPrvSE.exe プロセスが uwfwmi.dll にて UWF のオーバーレイ ファイルを取得する処理に CPU を消費する傾向があります。こちらは仕様に基づく動作となります。</p>
 </details>
 
 <hr>
-<h4 id="“UWF-Servicing-Mode”-実行時に-WSUS-の設定が参照されないのは不具合か"><a href="#“UWF-Servicing-Mode”-実行時に-WSUS-の設定が参照されないのは不具合か" class="headerlink" title="“UWF Servicing Mode” 実行時に WSUS の設定が参照されないのは不具合か"></a>“UWF Servicing Mode” 実行時に WSUS の設定が参照されないのは不具合か</h4><details><summary style="font-size: 10pt">回答</summary>
+<h4 id="“UWF-Servicing-Mode”-実行時に-WSUS-の設定が参照されないのは不具合か" data-numbered-heading><a href="#“UWF-Servicing-Mode”-実行時に-WSUS-の設定が参照されないのは不具合か" class="headerlink" title="“UWF Servicing Mode” 実行時に WSUS の設定が参照されないのは不具合か"></a><span class="heading-number">3.</span> “UWF Servicing Mode” 実行時に WSUS の設定が参照されないのは不具合か</h4><details><summary style="font-size: 10pt">回答</summary>
 
 <p>UWF の不具合として、2019 年 9 月 (Windows 10 1903 のみ 2019 年 10 月) の更新プログラムで修正しております。  </p>
 </details>
 
 <hr>
-<h4 id="フィルター有効化時にページファイル-Pagefile-sys-が削除されないようにしたい"><a href="#フィルター有効化時にページファイル-Pagefile-sys-が削除されないようにしたい" class="headerlink" title="フィルター有効化時にページファイル (Pagefile.sys) が削除されないようにしたい"></a>フィルター有効化時にページファイル (Pagefile.sys) が削除されないようにしたい</h4><details><summary style="font-size: 10pt">回答</summary>
+<h4 id="フィルター有効化時にページファイル-Pagefile-sys-が削除されないようにしたい" data-numbered-heading><a href="#フィルター有効化時にページファイル-Pagefile-sys-が削除されないようにしたい" class="headerlink" title="フィルター有効化時にページファイル (Pagefile.sys) が削除されないようにしたい"></a><span class="heading-number">4.</span> フィルター有効化時にページファイル (Pagefile.sys) が削除されないようにしたい</h4><details><summary style="font-size: 10pt">回答</summary>
 
 <p>初回の <code>uwfmgr.exe filter enable</code> コマンドの実行時に Pagefile に関するレジストリ値を操作する処理が実施される為です。回避策としては、<code>uwfmgr.exe filter enable</code> コマンドを実行した後、再起動の直前にもう一度 Pagefile.sys の設定を保護対象外のボリュームに対して実施する必要があります。  </p>
 </details>
 
 <hr>
-<h4 id="UWF-を有効化して利用開始する際のベストプラクティスについて"><a href="#UWF-を有効化して利用開始する際のベストプラクティスについて" class="headerlink" title="UWF を有効化して利用開始する際のベストプラクティスについて"></a>UWF を有効化して利用開始する際のベストプラクティスについて</h4><details><summary style="font-size: 10pt">回答</summary>
+<h4 id="UWF-を有効化して利用開始する際のベストプラクティスについて" data-numbered-heading><a href="#UWF-を有効化して利用開始する際のベストプラクティスについて" class="headerlink" title="UWF を有効化して利用開始する際のベストプラクティスについて"></a><span class="heading-number">5.</span> UWF を有効化して利用開始する際のベストプラクティスについて</h4><details><summary style="font-size: 10pt">回答</summary>
 
 <p>以下の実施についてご留意ください。  </p>
 <ul>

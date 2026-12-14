@@ -144,7 +144,7 @@
   </div>
 </aside>
 <script type="application/json" id="security-feed">{
-  "generated": "2026-12-14T07:25:38.344Z",
+  "generated": "2026-12-14T07:34:30.149Z",
   "indexUrl": "https://jpaiblog.github.io/blog/security/",
   "items": [
     {
@@ -200,12 +200,12 @@
 	
 	<section class="article typo">
   	<div class="article-entry" itemprop="articleBody">
-    	<p>UWF を有効化した環境で、メモリ ダンプを取得する方法についてご紹介します。</p>
+      <p>UWF を有効化した環境で、メモリ ダンプを取得する方法についてご紹介します。</p>
 <span id="more"></span>
 <br>
 
 <hr>
-<h2 id="はじめに"><a href="#はじめに" class="headerlink" title="はじめに"></a>はじめに</h2><ul>
+<h2 id="はじめに" data-numbered-heading><a href="#はじめに" class="headerlink" title="はじめに"></a><span class="heading-number">1.</span> はじめに</h2><ul>
 <li><p>概要  </p>
 <p> 強制メモリ ダンプを取得することで、現象発生時のメモリの状態を Memory.dmp ファイルとして保存し、そこから現象発生時のオペレーティング システムのメモリの状態や、行われていた処理などの詳細を確認することができます。  </p>
 </li>
@@ -220,7 +220,7 @@
 </li>
 </ul>
 <hr>
-<h2 id="事前準備"><a href="#事前準備" class="headerlink" title="事前準備"></a>事前準備</h2><ul>
+<h2 id="事前準備" data-numbered-heading><a href="#事前準備" class="headerlink" title="事前準備"></a><span class="heading-number">2.</span> 事前準備</h2><ul>
 <li><p>システム ドライブ以外に、メモリ ダンプを保存するボリュームを追加し、いずれかのドライブとしてマウントします。<br>※ この手順では D: ドライブとします。  </p>
 </li>
 <li><p>事前に UWF フィルターとボリュームの保護を実行します。この過程で PageFile の設定が一旦初期化されます。  </p>
@@ -228,7 +228,7 @@
  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">uwfmgr.exe volume protect c:  </span><br><span class="line">uwfmgr.exe filter enable  </span><br><span class="line">shutdown -r -t 0  </span><br></pre></td></tr></table></figure></li>
 </ul>
 <hr>
-<h2 id="Dump-出力設定手順"><a href="#Dump-出力設定手順" class="headerlink" title="Dump 出力設定手順"></a>Dump 出力設定手順</h2><ol>
+<h2 id="Dump-出力設定手順" data-numbered-heading><a href="#Dump-出力設定手順" class="headerlink" title="Dump 出力設定手順"></a><span class="heading-number">3.</span> Dump 出力設定手順</h2><ol>
 <li><p>UWF フィルターを無効化する。  </p>
 <p>実行例:  </p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">uwfmgr.exe filter disable  </span><br><span class="line">shutdown -r -t 0  </span><br></pre></td></tr></table></figure>
@@ -272,12 +272,12 @@
 <figure class="highlight dos"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">uwfmgr.exe filter enable  </span><br><span class="line">shutdown -r -t <span class="number">0</span>  </span><br></pre></td></tr></table></figure></li>
 </ol>
 <hr>
-<h2 id="Dump-の出力手順"><a href="#Dump-の出力手順" class="headerlink" title="Dump の出力手順"></a>Dump の出力手順</h2><p>調査対象の事象が発生した際に、NMI もしくはキーボード操作によってメモリ ダンプを出力させます。  </p>
+<h2 id="Dump-の出力手順" data-numbered-heading><a href="#Dump-の出力手順" class="headerlink" title="Dump の出力手順"></a><span class="heading-number">4.</span> Dump の出力手順</h2><p>調査対象の事象が発生した際に、NMI もしくはキーボード操作によってメモリ ダンプを出力させます。  </p>
 <ul>
 <li>取得対象: <code>D:\Dumps\Memory.dmp</code></li>
 </ul>
 <hr>
-<h2 id="※-参考情報"><a href="#※-参考情報" class="headerlink" title="※ 参考情報"></a>※ 参考情報</h2><ul>
+<h2 id="※-参考情報" data-numbered-heading><a href="#※-参考情報" class="headerlink" title="※ 参考情報"></a><span class="heading-number">5.</span> ※ 参考情報</h2><ul>
 <li><p><a target="_blank" rel="noopener" href="http://support.microsoft.com/kb/969028">Windows Server 2008 および Windows Server 2008 R2 でカーネルまたは完全メモリ ダンプ ファイルを生成する方法</a>  </p>
 </li>
 <li><p><a target="_blank" rel="noopener" href="http://support.microsoft.com/kb/254649/en-us">Overview of memory dump file options for Windows 2000, Windows XP, Windows Server 2003, Windows Vista, Windows Server 2008, Windows 7 and Windows Server 2008 R2</a>  </p>

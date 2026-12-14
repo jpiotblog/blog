@@ -8,14 +8,6 @@
     </url>
 
     <url>
-        <loc>https://jpiotblog.github.io/blog/2020/01/26/CollectInfo_UWF/</loc>
-        <lastmod>2026-08-05T05:12:53.000Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.6</priority>
-
-    </url>
-
-    <url>
         <loc>https://jpiotblog.github.io/blog/2020/08/11/Cancel-shutdown-with-Shell-Launcher/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
@@ -32,14 +24,6 @@
     </url>
 
     <url>
-        <loc>https://jpiotblog.github.io/blog/2021/05/06/IoTEdge-X509-Connect-IoTHub/</loc>
-        <lastmod>2026-08-05T05:12:53.000Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.6</priority>
-
-    </url>
-
-    <url>
         <loc>https://jpiotblog.github.io/blog/2021/04/28/IoTHub-mqtt-publish-topic-name/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
@@ -48,7 +32,7 @@
     </url>
 
     <url>
-        <loc>https://jpiotblog.github.io/blog/2021/04/19/KF-block-printscrn-combination/</loc>
+        <loc>https://jpiotblog.github.io/blog/2020/01/26/CollectInfo_UWF/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
@@ -64,7 +48,7 @@
     </url>
 
     <url>
-        <loc>https://jpiotblog.github.io/blog/2020/11/10/UWF-HORM/</loc>
+        <loc>https://jpiotblog.github.io/blog/2021/05/06/IoTEdge-X509-Connect-IoTHub/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
@@ -72,7 +56,7 @@
     </url>
 
     <url>
-        <loc>https://jpiotblog.github.io/blog/2020/02/12/UWF-dump-setting/</loc>
+        <loc>https://jpiotblog.github.io/blog/2021/04/19/KF-block-printscrn-combination/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
@@ -88,6 +72,14 @@
     </url>
 
     <url>
+        <loc>https://jpiotblog.github.io/blog/2020/11/10/UWF-HORM/</loc>
+        <lastmod>2026-08-05T05:12:53.000Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+
+    </url>
+
+    <url>
         <loc>https://jpiotblog.github.io/blog/2020/02/19/UWF-exclusions/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
@@ -96,7 +88,23 @@
     </url>
 
     <url>
+        <loc>https://jpiotblog.github.io/blog/2020/02/12/UWF-dump-setting/</loc>
+        <lastmod>2026-08-05T05:12:53.000Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+
+    </url>
+
+    <url>
         <loc>https://jpiotblog.github.io/blog/2020/02/20/UWF-longtermup/</loc>
+        <lastmod>2026-08-05T05:12:53.000Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+
+    </url>
+
+    <url>
+        <loc>https://jpiotblog.github.io/blog/2020/08/21/UWF-out-of-memory/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
@@ -113,14 +121,6 @@
 
     <url>
         <loc>https://jpiotblog.github.io/blog/2020/01/12/past-blog/</loc>
-        <lastmod>2026-08-05T05:12:53.000Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.6</priority>
-
-    </url>
-
-    <url>
-        <loc>https://jpiotblog.github.io/blog/2020/08/21/UWF-out-of-memory/</loc>
         <lastmod>2026-08-05T05:12:53.000Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>

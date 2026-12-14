@@ -149,7 +149,7 @@
   </div>
 </aside>
 <script type="application/json" id="security-feed">{
-  "generated": "2026-12-14T07:25:38.344Z",
+  "generated": "2026-12-14T07:34:30.149Z",
   "indexUrl": "https://jpaiblog.github.io/blog/security/",
   "items": [
     {
@@ -205,21 +205,21 @@
 	
 	<section class="article typo">
   	<div class="article-entry" itemprop="articleBody">
-    	<p>IoT Edge デバイスを IoT Hub に接続する方法について、X.509 証明書を使用する場合の具体的な手順例をご紹介します。</p>
+      <p>IoT Edge デバイスを IoT Hub に接続する方法について、X.509 証明書を使用する場合の具体的な手順例をご紹介します。</p>
 <span id="more"></span>
 <br>
 
 <hr>
-<h1 id="IoT-Edge-デバイスを-IoT-Hub-に接続する方法-X-509-証明書"><a href="#IoT-Edge-デバイスを-IoT-Hub-に接続する方法-X-509-証明書" class="headerlink" title="IoT Edge デバイスを IoT Hub に接続する方法 (X.509 証明書)"></a>IoT Edge デバイスを IoT Hub に接続する方法 (X.509 証明書)</h1><p>IoT Hub に IoT Edge デバイスを接続する際の認証情報としては対称キー (SAS トークン) の他に X.509 証明書がサポートされています。以下は X.509 証明書の拇印を利用して IoT Edge デバイスを IoT Hub に接続するための具体的な手順となります。</p>
-<h2 id="検証環境"><a href="#検証環境" class="headerlink" title="検証環境"></a>検証環境</h2><ul>
+<h1 id="IoT-Edge-デバイスを-IoT-Hub-に接続する方法-X-509-証明書" data-numbered-heading><a href="#IoT-Edge-デバイスを-IoT-Hub-に接続する方法-X-509-証明書" class="headerlink" title="IoT Edge デバイスを IoT Hub に接続する方法 (X.509 証明書)"></a><span class="heading-number">1.</span> IoT Edge デバイスを IoT Hub に接続する方法 (X.509 証明書)</h1><p>IoT Hub に IoT Edge デバイスを接続する際の認証情報としては対称キー (SAS トークン) の他に X.509 証明書がサポートされています。以下は X.509 証明書の拇印を利用して IoT Edge デバイスを IoT Hub に接続するための具体的な手順となります。</p>
+<h2 id="検証環境" data-numbered-heading><a href="#検証環境" class="headerlink" title="検証環境"></a><span class="heading-number">1.1</span> 検証環境</h2><ul>
 <li>ホスト OS: Ubuntu 18.04 LTS</li>
 <li>IoT Edge バージョン: 1.0.10.4</li>
 </ul>
-<h2 id="手順"><a href="#手順" class="headerlink" title="手順"></a>手順</h2><h3 id="1-IoT-Edge-をインストールする"><a href="#1-IoT-Edge-をインストールする" class="headerlink" title="(1) IoT Edge をインストールする"></a>(1) IoT Edge をインストールする</h3><p>下記の手順に従って「IoT Edge をインストールする」の項目まで作業を進めます。</p>
+<h2 id="手順" data-numbered-heading><a href="#手順" class="headerlink" title="手順"></a><span class="heading-number">1.2</span> 手順</h2><h3 id="1-IoT-Edge-をインストールする" data-numbered-heading><a href="#1-IoT-Edge-をインストールする" class="headerlink" title="(1) IoT Edge をインストールする"></a><span class="heading-number">1.2.1</span> (1) IoT Edge をインストールする</h3><p>下記の手順に従って「IoT Edge をインストールする」の項目まで作業を進めます。</p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/azure/iot-edge/how-to-install-iot-edge?view=iotedge-2018-06">Azure IoT Edge for Linux をインストールまたはアンインストールする</a></li>
 </ul>
-<h3 id="2-テスト用の証明書を生成する"><a href="#2-テスト用の証明書を生成する" class="headerlink" title="(2) テスト用の証明書を生成する"></a>(2) テスト用の証明書を生成する</h3><p>下記ドキュメントの Bash 向けの手順でテスト用の証明書を生成します。これは IoT Edge をインストールした Ubuntu 上で実行しても問題ありません。</p>
+<h3 id="2-テスト用の証明書を生成する" data-numbered-heading><a href="#2-テスト用の証明書を生成する" class="headerlink" title="(2) テスト用の証明書を生成する"></a><span class="heading-number">1.2.2</span> (2) テスト用の証明書を生成する</h3><p>下記ドキュメントの Bash 向けの手順でテスト用の証明書を生成します。これは IoT Edge をインストールした Ubuntu 上で実行しても問題ありません。</p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/azure/iot-edge/how-to-create-test-certificates?view=iotedge-2018-06">IoT Edge デバイスの機能をテストするためのデモ用の証明書を作成する</a></li>
 </ul>
@@ -227,18 +227,18 @@
 <p>コマンド例:</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">git clone https://github.com/Azure/iotedge.git  </span><br><span class="line">mkdir certgen  </span><br><span class="line">cp iotedge/tools/CACertificates/*.cnf certgen/  </span><br><span class="line">cp iotedge/tools/CACertificates/certGen.sh certgen/  </span><br><span class="line">cd certgen  </span><br><span class="line">./certGen.sh create_root_and_intermediate  </span><br><span class="line">./certGen.sh create_edge_device_identity_certificate &quot;u1804serveredge01&quot;  </span><br></pre></td></tr></table></figure>
 
-<h3 id="3-デバイス証明書の拇印を確認する"><a href="#3-デバイス証明書の拇印を確認する" class="headerlink" title="(3) デバイス証明書の拇印を確認する"></a>(3) デバイス証明書の拇印を確認する</h3><p>コマンド例:</p>
+<h3 id="3-デバイス証明書の拇印を確認する" data-numbered-heading><a href="#3-デバイス証明書の拇印を確認する" class="headerlink" title="(3) デバイス証明書の拇印を確認する"></a><span class="heading-number">1.2.3</span> (3) デバイス証明書の拇印を確認する</h3><p>コマンド例:</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">openssl x509 -in certs/iot-edge-device-identity-u1804serveredge01.cert.pem -fingerprint -noout</span><br></pre></td></tr></table></figure>
 
 <p>出力例:</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">SHA1 Fingerprint=07:49:D2:99:AD:39:88:AD:1E:CA:36:BD:5B:33:B1:55:48:CA:CE:82</span><br></pre></td></tr></table></figure>
 
-<h3 id="4-IoT-Hub-に-IoT-Edge-デバイスを登録する"><a href="#4-IoT-Hub-に-IoT-Edge-デバイスを登録する" class="headerlink" title="(4) IoT Hub に IoT Edge デバイスを登録する"></a>(4) IoT Hub に IoT Edge デバイスを登録する</h3><p>Azure ポータルから IoT Edge デバイスを追加します。</p>
+<h3 id="4-IoT-Hub-に-IoT-Edge-デバイスを登録する" data-numbered-heading><a href="#4-IoT-Hub-に-IoT-Edge-デバイスを登録する" class="headerlink" title="(4) IoT Hub に IoT Edge デバイスを登録する"></a><span class="heading-number">1.2.4</span> (4) IoT Hub に IoT Edge デバイスを登録する</h3><p>Azure ポータルから IoT Edge デバイスを追加します。</p>
 <p><img src="https://jpiotblog.github.io/images/IoTEdge-X509-Connect-IoTHub/Register-IoTEdge-Device.png" alt="Register-IoTEdge-Device.png"></p>
 <p>手順 (2) で指定したデバイス ID (この例では “u1804serveredge01”) および手順 (3) で確認した拇印を入力します。</p>
 <p>入力例:</p>
 <p><img src="https://jpiotblog.github.io/images/IoTEdge-X509-Connect-IoTHub/Register-IoTEdge-Device-2.png" alt="Register-IoTEdge-Device-2.png"></p>
-<h3 id="5-IoT-Edge-の-config-yaml-を編集してデーモンを再起動する"><a href="#5-IoT-Edge-の-config-yaml-を編集してデーモンを再起動する" class="headerlink" title="(5) IoT Edge の config.yaml を編集してデーモンを再起動する"></a>(5) IoT Edge の config.yaml を編集してデーモンを再起動する</h3><p>上記 “Azure IoT Edge for Linux をインストールまたはアンインストールする” の「オプション 2:X.509 証明書を使用した認証」に従って設定を行います。</p>
+<h3 id="5-IoT-Edge-の-config-yaml-を編集してデーモンを再起動する" data-numbered-heading><a href="#5-IoT-Edge-の-config-yaml-を編集してデーモンを再起動する" class="headerlink" title="(5) IoT Edge の config.yaml を編集してデーモンを再起動する"></a><span class="heading-number">1.2.5</span> (5) IoT Edge の config.yaml を編集してデーモンを再起動する</h3><p>上記 “Azure IoT Edge for Linux をインストールまたはアンインストールする” の「オプション 2:X.509 証明書を使用した認証」に従って設定を行います。</p>
 <p>config.yaml の設定例:</p>
 <figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">provisioning:</span></span><br><span class="line">    <span class="attr">source:</span> <span class="string">&quot;manual&quot;</span></span><br><span class="line">    <span class="attr">authentication:</span></span><br><span class="line">        <span class="attr">method:</span> <span class="string">&quot;x509&quot;</span></span><br><span class="line">        <span class="attr">iothub_hostname:</span> <span class="string">&quot;&lt;YOUR IOT HUB NAME&gt;.azure-devices.net&quot;</span></span><br><span class="line">        <span class="attr">device_id:</span> <span class="string">&quot;u1804serveredge01&quot;</span></span><br><span class="line">        <span class="attr">identity_cert:</span> <span class="string">&quot;file:///home/user/certgen/certs/iot-edge-device-identity-u1804serveredge01.cert.pem&quot;</span></span><br><span class="line">        <span class="attr">identity_pk:</span> <span class="string">&quot;file:///home/user/certgen/private/iot-edge-device-identity-u1804serveredge01.key.pem&quot;</span></span><br><span class="line">    <span class="attr">dynamic_reprovisioning:</span> <span class="literal">false</span></span><br></pre></td></tr></table></figure>
 
@@ -251,7 +251,7 @@
 <p>config.yaml の変更内容を保存したら IoT Edge デーモンを再起動します。</p>
 <figure class="highlight console"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo systemctl restart iotedge</span><br></pre></td></tr></table></figure>
 
-<h3 id="注意点"><a href="#注意点" class="headerlink" title="注意点"></a>注意点</h3><p>IoT Edge デバイスは CA 証明書による複数デバイスの包括的な認証には対応していないため、自己署名証明書ではなく他の CA によって署名された証明書を使用する場合であっても、手順 (4) では「X.509 自己署名済み」を選択して証明書の拇印を個別で登録する必要があります。また、Device Provisioning Service (DPS) で IoT Edge デバイスをグループ登録することは可能ですが、この場合も IoT Hub には証明書の拇印が登録されます。</p>
+<h3 id="注意点" data-numbered-heading><a href="#注意点" class="headerlink" title="注意点"></a><span class="heading-number">1.2.6</span> 注意点</h3><p>IoT Edge デバイスは CA 証明書による複数デバイスの包括的な認証には対応していないため、自己署名証明書ではなく他の CA によって署名された証明書を使用する場合であっても、手順 (4) では「X.509 自己署名済み」を選択して証明書の拇印を個別で登録する必要があります。また、Device Provisioning Service (DPS) で IoT Edge デバイスをグループ登録することは可能ですが、この場合も IoT Hub には証明書の拇印が登録されます。</p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/azure/iot-hub/iot-hub-x509ca-overview">X.509 CA 証明書を使用したデバイス認証</a></li>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/azure/iot-edge/how-to-auto-provision-x509-certs?view=iotedge-2020-11">X.509 証明書を使用して IoT Edge デバイスを作成およびプロビジョニングする</a></li>

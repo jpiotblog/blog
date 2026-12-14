@@ -147,7 +147,7 @@
   </div>
 </aside>
 <script type="application/json" id="security-feed">{
-  "generated": "2026-12-14T07:25:38.344Z",
+  "generated": "2026-12-14T07:34:30.149Z",
   "indexUrl": "https://jpaiblog.github.io/blog/security/",
   "items": [
     {
@@ -203,7 +203,7 @@
 	
 	<section class="article typo">
   	<div class="article-entry" itemprop="articleBody">
-    	<p>Unified Write Filter (UWF) と共に Hibernate Once&#x2F;Resume Many (HORM) 機能を使用する際の留意点を紹介いたします。  </p>
+      <p>Unified Write Filter (UWF) と共に Hibernate Once&#x2F;Resume Many (HORM) 機能を使用する際の留意点を紹介いたします。  </p>
 <span id="more"></span>
 <br>
 統合書き込みフィルター (UWF) と共に Hibernate Once/Resume Many (HORM) 機能を使用することで、事前に構成された状態でデバイスを起動することが可能になります。HORM が有効になると、システムは常に最後に保存された休止状態ファイル (hiberfil.sys) から再開および再起動されます。機能の有効化など具体的な手順は、下記サイトを参照ください。  
@@ -213,7 +213,7 @@
 </ul>
 <p>本記事では、HORM を有効化する際の留意点をお纏めいたします。  </p>
 <hr>
-<h2 id="要件等"><a href="#要件等" class="headerlink" title="要件等"></a>要件等</h2><p>具体的な要件は以下サイトに纏めておりますので、ご参照ください。  </p>
+<h2 id="要件等" data-numbered-heading><a href="#要件等" class="headerlink" title="要件等"></a><span class="heading-number">1.</span> 要件等</h2><p>具体的な要件は以下サイトに纏めておりますので、ご参照ください。  </p>
 <ul>
 <li><p><a target="_blank" rel="noopener" href="https://docs.microsoft.com/ja-jp/windows-hardware/customize/enterprise/hibernate-once-resume-many-horm-#requirements">要件</a></p>
 <blockquote>
@@ -232,7 +232,7 @@
 </li>
 </ul>
 <hr>
-<h2 id="状態確認方法"><a href="#状態確認方法" class="headerlink" title="状態確認方法"></a>状態確認方法</h2><p>HORM の有効&#x2F;無効状態は uwfmgr.exe get-config コマンドの結果から確認することが出来ません。そのため、下記レジストリ値などから確認を行うことをお勧めしております。  </p>
+<h2 id="状態確認方法" data-numbered-heading><a href="#状態確認方法" class="headerlink" title="状態確認方法"></a><span class="heading-number">2.</span> 状態確認方法</h2><p>HORM の有効&#x2F;無効状態は uwfmgr.exe get-config コマンドの結果から確認することが出来ません。そのため、下記レジストリ値などから確認を行うことをお勧めしております。  </p>
 <p><code>キー: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\uwfvol\Parameters\Dynamic</code><br><code>名前: HormEnabled</code><br><code>種類: DWORD</code><br><code>値: (0: 無効 / 1 有効)</code>  </p>
 <p>コマンドで確認する場合は、以下の通り実行ください。  </p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">reg query &quot;HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\uwfvol\Parameters\Dynamic&quot; /v &quot;HormEnabled&quot;</span><br></pre></td></tr></table></figure>
@@ -249,7 +249,7 @@
 <p>Unified Write Filter already disabled - no action taken.  </p>
 </blockquote>
 <hr>
-<h2 id="特定のドライブを保護せずに-HORM-を有効化する方法"><a href="#特定のドライブを保護せずに-HORM-を有効化する方法" class="headerlink" title="特定のドライブを保護せずに HORM を有効化する方法"></a>特定のドライブを保護せずに HORM を有効化する方法</h2><p>HORM 機能を有効化する際、全てのボリュームを保護しておくことが前提となりますが、一部のボリュームを保護せずに使用したい場合がありす。UWF の前身である EWF では、HORM を有効化する際に保護対象外のボリュームを dismount することで対応可能といった記事がございますが、UWF でも同様の方法が利用いただけます。  </p>
+<h2 id="特定のドライブを保護せずに-HORM-を有効化する方法" data-numbered-heading><a href="#特定のドライブを保護せずに-HORM-を有効化する方法" class="headerlink" title="特定のドライブを保護せずに HORM を有効化する方法"></a><span class="heading-number">3.</span> 特定のドライブを保護せずに HORM を有効化する方法</h2><p>HORM 機能を有効化する際、全てのボリュームを保護しておくことが前提となりますが、一部のボリュームを保護せずに使用したい場合がありす。UWF の前身である EWF では、HORM を有効化する際に保護対象外のボリュームを dismount することで対応可能といった記事がございますが、UWF でも同様の方法が利用いただけます。  </p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://docs.microsoft.com/en-us/previous-versions/windows/embedded/ff794826(v=winembedded.60)">Use an Unprotected Volume in a Hibernate Once&#x2F;Resume Many Environment (Standard 7 SP1)</a></li>
 </ul>
