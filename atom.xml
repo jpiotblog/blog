@@ -52,9 +52,9 @@
     <category term="IoT Edge" scheme="https://jpiotblog.github.io/blog/categories/IoT-Hub/IoT-Edge/"/>
     
     
-    <category term="IoT Hub" scheme="https://jpiotblog.github.io/blog/tags/IoT-Hub/"/>
-    
     <category term="IoT Edge" scheme="https://jpiotblog.github.io/blog/tags/IoT-Edge/"/>
+    
+    <category term="IoT Hub" scheme="https://jpiotblog.github.io/blog/tags/IoT-Hub/"/>
     
     <category term="X.509" scheme="https://jpiotblog.github.io/blog/tags/X-509/"/>
     
